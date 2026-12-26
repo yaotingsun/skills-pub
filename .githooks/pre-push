@@ -1,0 +1,3 @@
+#!/bin/sh
+# Runs before every push. Stops the push when a check fails.
+exec python3 "$(git rev-parse --show-toplevel)/scripts/skillrepo.py" pre-push "$1" "$2"
